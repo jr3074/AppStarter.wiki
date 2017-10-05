@@ -2,7 +2,7 @@
 
 Step 1: Download Kodi for Amazon Fire TV
 
-Go to the [kodi download apk](https://www.androidapksbox.com/kodi/) page and download the latest apk for Android [https://en.wikipedia.org/wiki/ARM_architecture](ARM version).
+Go to the [kodi download apk](https://www.androidapksbox.com/kodi/) page and download the latest apk for Android [ARM version](https://en.wikipedia.org/wiki/ARM_architecture).
 
 Step 2: Put ADB Debugging on your Amazon Fire TV
 
